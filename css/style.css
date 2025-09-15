@@ -1,0 +1,52 @@
+
+.corpo_site{
+    background-color: rgba(53, 117, 120, 1);
+    margin: 0;
+}
+.fundo__header{
+    background-color: rgba(53, 117, 120, 1);
+    width: 100%;
+    
+}
+
+.header{
+    background-color: rgba(241, 231, 214, 1);
+    
+}
+
+.titulo_area_do_aluno{
+}
+
+.faixa_Bem-vindo{
+    background-color:  rgba(241, 231, 214, 1);
+    text-align: center;
+}
+
+.agendamento{
+    background-color: rgba(241, 231, 214, 1);
+    text-align: center;
+    width: 200px;
+    height: 113px;
+ 
+}
+
+.aulas{
+    background-color: rgba(255, 216, 150, 1);
+    text-align: center;
+    width: 200px;
+    height: 113px;
+}
+
+.Notificacao{
+    background-color: rgba(241, 231, 214, 1);
+    text-align: center;
+    width: 200px;
+    height: 113px;
+}
+
+.editar_perfil{
+    background-color: rgba(255, 216, 150, 1);
+    text-align: center;
+    width: 200px;
+    height: 113px;
+}
